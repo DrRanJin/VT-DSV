@@ -1,0 +1,42 @@
+- title: Data Quality in Manufacturing Industrial Internet Integration
+  sponsor: National Science Foundation · CMMI-2331985
+  dates: 2023–2026
+  role: PI
+  status: Active in CV period
+  summary: Research on data quality in manufacturing Industrial Internet integration.
+  visual: data-quality-project.svg
+- title: AI Guided Domain Adaptation and Generalization for Industrial Robots
+  sponsor: NIST
+  dates: 2025–2026
+  role: PI
+  status: Active in CV period
+  summary: AI-guided domain adaptation and generalization methods for industrial robotics.
+  visual: domain-adaptation-project.svg
+- title: Agentic AI for Automatic Optimization and Machine Learning in Supply Chain
+  sponsor: SWARM Engineering
+  dates: 2025–2027
+  role: PI
+  status: Active in CV period
+  summary: Agentic AI for automated optimization and machine learning in supply-chain applications.
+  visual: agentic-ai-project.svg
+- title: Data Quality Assurance for AI Model-Enhanced Robotics Anomaly Detection
+  sponsor: NIST
+  dates: 2024–2025
+  role: PI
+  status: Recent
+  summary: Data-quality assurance methods supporting AI-enhanced robotic anomaly detection.
+  visual: robotics-quality-project.svg
+- title: AutoML and Optimization in Food Supply Chain
+  sponsor: SWARM Engineering
+  dates: 2023–2025
+  role: PI
+  status: Recent
+  summary: AutoML and optimization methods for food supply-chain decision support.
+  visual: data-quality-project.svg
+- title: 'EAGER: AM: CoFedAI — Cost-sensitive Federated AI for Smart Manufacturing Data-Sharing'
+  sponsor: National Science Foundation · CMMI-2208864
+  dates: 2022–2024
+  role: Co-PI
+  status: Completed
+  summary: Cost-sensitive federated AI for data sharing in smart manufacturing.
+  visual: data-quality-project.svg

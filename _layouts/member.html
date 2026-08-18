@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<section class="page-hero compact"><div class="container member-hero"><img src="{{ page.image | relative_url }}" alt="Portrait placeholder for {{ page.name }}"><div><p class="eyebrow">{{ page.role_label }}</p><h1>{{ page.name }}</h1><p class="lead">{{ page.affiliation }}</p>{% if page.topic %}<p>{{ page.topic }}</p>{% endif %}</div></div></section><section class="section"><div class="container prose">{{ content }}</div></section>

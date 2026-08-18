@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07172c"/><stop offset="1" stop-color="#124e71"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#55d6ff" stop-opacity=".75"/><stop offset="1" stop-color="#55d6ff" stop-opacity="0"/></radialGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity=".28"/></filter>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="900" height="560" rx="42" fill="url(#bg)"/><rect width="900" height="560" rx="42" fill="url(#grid)"/>
+<circle cx="720" cy="120" r="210" fill="url(#glow)" opacity=".33"/>
+
+<g filter="url(#shadow)"><path d="M120 405H780" stroke="#b9d9ea" stroke-width="9" stroke-linecap="round"/>
+<path d="M190 405V300h115v105m45 0V235h135v170m45 0V275h150v130" fill="#0c2d4d" stroke="#83c9e8" stroke-width="5"/>
+<path d="M210 300l55-55 40 55m68-65 44-80 45 80m91 40 58-55 58 55" fill="none" stroke="#E87722" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#63d7ff"><circle cx="265" cy="245" r="12"/><circle cx="417" cy="155" r="12"/><circle cx="611" cy="220" r="12"/></g>
+<g stroke="#63d7ff" stroke-width="4" opacity=".85"><path d="M265 245C340 170 350 195 417 155"/><path d="M417 155C510 120 555 160 611 220"/><path d="M611 220C685 165 730 175 774 140"/></g>
+<g transform="translate(590 330)" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"><path d="M0 70l65-55 48 25 54-66"/><circle cx="0" cy="70" r="15" fill="#E87722" stroke="none"/><circle cx="65" cy="15" r="15" fill="#E87722" stroke="none"/><circle cx="113" cy="40" r="15" fill="#E87722" stroke="none"/></g></g>
+<rect x="42" y="42" width="816" height="476" rx="30" fill="none" stroke="#fff" stroke-opacity=".10"/>
+</svg>

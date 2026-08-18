@@ -1,0 +1,1 @@
+document.querySelectorAll('.filter-btn').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const type=btn.dataset.type;document.querySelectorAll('.pub').forEach(p=>p.hidden=type!=='all'&&p.dataset.type!==type);}));

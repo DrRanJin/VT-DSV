@@ -1,0 +1,4 @@
+---
+title: News
+---
+<section class="page-hero visual-page-hero"><div class="container"><p class="eyebrow">News</p><h1>Lab news and research updates</h1><p class="lead">Publications, projects, people, presentations, and other lab milestones.</p></div></section><section class="section"><div class="container narrow"><div class="news-list full-news">{% for item in site.data.news %}<article class="news-item"><div class="news-date">{{ item.date | date: "%b %d" }}<small>{{ item.date | date: "%Y" }}</small></div><div><span class="news-tag">{{ item.tag }}</span><h2><a href="{{ item.link | relative_url }}">{{ item.title }}</a></h2><p>{{ item.summary }}</p></div></article>{% endfor %}</div><div class="editor-note"><strong>Adding future news:</strong> edit <code>_data/news.yml</code>. See <code>EDITING_GUIDE.md</code> in the website package.</div></div></section>

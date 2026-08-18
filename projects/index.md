@@ -1,0 +1,4 @@
+---
+title: Projects
+---
+<section class="page-hero visual-page-hero"><div class="container"><p class="eyebrow">Projects</p><h1>Selected externally funded research</h1><p class="lead">A curated selection from external research projects listed in the CV.</p></div></section><section class="section"><div class="container"><div class="project-feature-grid light-projects">{% for project in site.data.projects %}<article class="project-feature"><img src="{{ '/images/generated/' | append: project.visual | relative_url }}" alt="Generated project illustration"><div class="project-feature-body"><p class="sponsor">{{ project.sponsor }}</p><h3>{{ project.title }}</h3><p>{{ project.summary }}</p><div class="badges"><span class="badge">{{ project.role }}</span><span class="badge">{{ project.dates }}</span><span class="badge">{{ project.status }}</span></div></div></article>{% endfor %}</div></div></section>

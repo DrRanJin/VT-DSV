@@ -1,0 +1,4 @@
+---
+title: Contact
+---
+<section class="page-hero"><div class="container"><p class="eyebrow">Contact</p><h1>Connect with the lab</h1><p class="lead">Laboratory of Data Science and Visualization · Grado Department of Industrial and Systems Engineering · Virginia Tech</p></div></section><section class="section"><div class="container split"><div class="card"><h2>Lab Director</h2><p><strong>Professor Ran Jin</strong></p><p><a href="mailto:jran5@vt.edu">jran5@vt.edu</a></p><p><a href="https://orcid.org/0000-0003-3847-4538">ORCID 0000-0003-3847-4538</a></p></div><div class="card"><h2>Prospective students & collaborators</h2><p>This starter text should be reviewed before publication. Add your preferred instructions for prospective students, collaborators, sponsors, and media inquiries here.</p></div></div></section>

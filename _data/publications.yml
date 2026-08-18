@@ -1,0 +1,576 @@
+- id: J1
+  type: journal
+  title: "Quality Prediction and Control in Rolling Processes using Logistic Regression,"
+  year: "2007"
+  doi: ""
+  citation: "Jin, R., Li, J. and Shi, J.**, “Quality Prediction and Control in Rolling Processes using Logistic Regression,” NAMRI/SME Transactions, 35: 113-120, On-Line: 2007"
+- id: J2
+  type: journal
+  title: "Robust Fixture Layout Design for a Product Family Assembled in a Multistage Reconfigurable Line,"
+  year: "2020"
+  doi: "10.1115/1"
+  citation: "Izquierdo, L., Hu, J., Du, H., Jin, R., Jee, H. and Shi, J.**, “Robust Fixture Layout Design for a Product Family Assembled in a Multistage Reconfigurable Line,” ASME Transactions, Journal of Manufacturing Sciences and Engineering, 131(4), 041008, On-Line: July 13, 2009, (IF: 3.033 2020), https://doi.org/10.1115/1.3123320"
+- id: J3
+  type: journal
+  title: "PDE-Constrained Gaussian Process Model on Material Removal Rate of Wire Saw Slicing Process,"
+  year: "2020"
+  doi: "10.1115/1"
+  citation: "Zhao, H., Jin, R., Wu, S. and Shi, J.**, “PDE-Constrained Gaussian Process Model on Material Removal Rate of Wire Saw Slicing Process,” ASME Transactions, Journal of Manufacturing Sciences and Engineering, 133(2): 021012. On-Line March 23, 2011, (IF: 3.033 2020), https://doi.org/10.1115/1.4003617"
+- id: J4
+  type: journal
+  title: "Reconfigured Piecewise Linear Regression Tree for Multistage Manufacturing Process Control,"
+  year: "2011"
+  doi: "10.1080/0740817X"
+  citation: "Jin, R. and Shi, J.**, “Reconfigured Piecewise Linear Regression Tree for Multistage Manufacturing Process Control,” IIE Transactions, 44(4): 249-261, On-Line: May 24, 2011, (IF:1.579 2020), https://doi.org/10.1080/0740817X.2011.564603"
+- id: J5
+  type: journal
+  title: "Sequential Measurement Strategy for Wafer Geometric Profile Estimation,"
+  year: "2012"
+  doi: "10.1080/0740817X"
+  citation: "Jin, R., Chang, C.J. and Shi, J.**, “Sequential Measurement Strategy for Wafer Geometric Profile Estimation,” IIE Transactions, 44(1): 1-12, On-Line: May 24, 2011, (IF:1.579 2020), https://doi.org/10.1080/0740817X.2011.557030 (Best Applied Paper Award in IIE Transactions Quality and Reliability Engineering 2012)"
+- id: J6
+  type: journal
+  title: "Multimode Variation Modeling and Process Monitoring for Serial-Parallel Multistage Manufacturing Processes,"
+  year: "2012"
+  doi: "10.1080/0740817X"
+  citation: "Jin, R.** and Liu, K., “Multimode Variation Modeling and Process Monitoring for Serial-Parallel Multistage Manufacturing Processes,” IIE Transactions, 45: 617-629, On-Line: October 23, 2012, (IF:1.579 2020), https://doi.org/10.1080/0740817X.2012.728729"
+- id: J7
+  type: journal
+  title: "Gaussian Process Modeling for Engineered Surfaces with Applications to Si Wafer Production,"
+  year: "2021"
+  doi: "10.1002/sta4"
+  citation: "Plumlee, M.**, Jin, R., Joseph, R.V. and Shi, J., “Gaussian Process Modeling for Engineered Surfaces with Applications to Si Wafer Production,” Stat, 2: 159-170, On-Line: August 12, 2013, (IF: 1.20 2021), https://doi.org/10.1002/sta4.26"
+- id: J8
+  type: journal
+  title: "A Hierarchical Model for Characterizing Spatial Wafer Variations,"
+  year: "2013"
+  doi: "10.1080/00207543"
+  citation: "Bao, L., Wang, K.** and Jin, R., “A Hierarchical Model for Characterizing Spatial Wafer Variations,” International Journal of Production Research, 52(6): 1827-1842, On-Line: October 25, 2013, (IF: 8.568 2021), https://doi.org/10.1080/00207543.2013.849389"
+- id: J9
+  type: journal
+  title: "Process Adjustment with an Asymmetric Quality Loss Function,"
+  year: "2013"
+  doi: "10.1016/j"
+  citation: "Zhang, J.**, Li, W., Wang, K., and Jin, R., “Process Adjustment with an Asymmetric Quality Loss Function,” Journal of Manufacturing Systems, 33(1): 159-165, On-Line: November 14, 2013, (IF: 8.633 2021), https://doi.org/10.1016/j.jmsy.2013.10.001"
+- id: J10
+  type: journal
+  title: "Monitoring Profile Trajectories with Dynamic Time Warping Alignment,"
+  year: "2020"
+  doi: "10.1002/qre"
+  citation: "Dai, C., Wang, K.** and Jin. R., “Monitoring Profile Trajectories with Dynamic Time Warping Alignment,” Quality and Reliability Engineering International, 30(6): 815-827, On-Line: June 10, 2014, (IF: 2.885 2020), https://doi.org/10.1002/qre.1667"
+- id: J11
+  type: journal
+  title: "Ensemble Modeling for Data Fusion in Manufacturing Process Scale-up,"
+  year: "2014"
+  doi: "10.1080/0740817X"
+  citation: "Jin, R.** and Deng, X., “Ensemble Modeling for Data Fusion in Manufacturing Process Scale-up,” IIE Transactions, 47(3), 203-214, On-Line: October 30, 2014, (IF:1.579 2020), https://doi.org/10.1080/0740817X.2014.916580"
+- id: J12
+  type: journal
+  title: "QQ models: Joint Modeling for Quantitative and Qualitative Quality Responses in Manufacturing Systems,"
+  year: "2015"
+  doi: "10.1080/00401706"
+  citation: "Deng, X. and Jin, R.**, “QQ models: Joint Modeling for Quantitative and Qualitative Quality Responses in Manufacturing Systems,” Technometrics, 57(3), 320-331, On-Line, April 18, 2015, (IF: 2.988 2020), https://doi.org/10.1080/00401706.2015.1029079"
+- id: J13
+  type: journal
+  title: "Nonlinear General Path Models for Degradation Data with Dynamic Covariates,"
+  year: "2019"
+  doi: "10.1002/asmb"
+  citation: "Xu, Z., Hong, Y.** and Jin, R., “Nonlinear General Path Models for Degradation Data with Dynamic Covariates,” Applied Stochastic Models in Business and Industry, 32(2): 153-167, On-Line, August 12, 2015, (IF:1.338 2019), https://doi.org/10.1002/asmb.2129"
+- id: J14
+  type: journal
+  title: "A Multi-task Lasso Model for Investigating Multi-module Design Factors, Operational Factors and Covariates in Tubular Microbial Fuel Cells,"
+  year: "2020"
+  doi: "10.1021/acssuschemeng"
+  citation: "Sun, H., Luo, S., Jin, R.** and He, Z.**, “A Multi-task Lasso Model for Investigating Multi-module Design Factors, Operational Factors and Covariates in Tubular Microbial Fuel Cells,” ACS Sustainable Chemistry and Engineering, 3(12): 3231-3238, On-Line: October 28, 2015, (IF: 8.198 2020), https://doi.org/10.1021/acssuschemeng.5b00820"
+- id: J15
+  type: journal
+  title: "A Review of Modeling Bioelectrochemical System: Engineering and Statistical Aspects,"
+  year: "2021"
+  doi: "10.3390/en9020111"
+  citation: "Luo, S., Sun, H., Ping, Q., Jin, R.** and He, Z.**, “A Review of Modeling Bioelectrochemical System: Engineering and Statistical Aspects,” Energies, 9(2): 111, On-Line: February 18, 2016, (IF: 3.004 2021), https://doi.org/10.3390/en9020111"
+- id: J16
+  type: journal
+  title: "Logistic Regression for Crystal Growth Process Modeling through Hierarchical Nonnegative Garrote based Variable Selection,"
+  year: "2014"
+  doi: "10.1080/0740817X"
+  citation: "Sun, H., Deng, X., Wang, K., and Jin, R.**, “Logistic Regression for Crystal Growth Process Modeling through Hierarchical Nonnegative Garrote based Variable Selection,” IIE Transactions, 48(8): 787-796, On-Line: Mar 24, 2016, (IF:1.579 2020), https://doi.org/10.1080/0740817X.2016.1167286 (Best Student Paper Award Finalist, Quality Control and Reliability Engineering Track, Industrial and Systems Engineering Research Conference 2014)"
+- id: J17
+  type: journal
+  title: "Unaligned Profile Monitoring using Penalized Methods,"
+  year: "2066"
+  doi: "10.1002/qre"
+  citation: "Zang, Y., Wang, K.** and Jin, R., “Unaligned Profile Monitoring using Penalized Methods,” Quality and Reliability Engineering International, 32(8), 2761-2776, On-Line, August 15, 2016, (IF: 2.885 2020), https://doi.org/10.1002/qre.2066"
+- id: J18
+  type: journal
+  title: "Statistical Process Control for Multistage Processes with Non-repeating Cyclic Profiles,"
+  year: "2015"
+  doi: "10.1080/0740817X"
+  citation: "Tian, W.**, Jin, R., Huang, T., and Camelio, J., “Statistical Process Control for Multistage Processes with Non-repeating Cyclic Profiles,” IISE Transactions, 49(3): 320-331, On-Line: October 4, 2016, (IF: 2.90 2020), https://doi.org/10.1080/0740817X.2016.1241454 (Best Student Paper Award Finalist, Process Industries Track, Industrial and Systems Engineering Research Conference 2015)"
+- id: J19
+  type: journal
+  title: "Statistical Modeling for Visualization Evaluation through Data Fusion,"
+  year: "2016"
+  doi: "10.1016/j"
+  citation: "Chen, X. and Jin, R.**, “Statistical Modeling for Visualization Evaluation through Data Fusion,” Applied Ergonomics, 65: 551-561, On-Line, January 19, 2017, (IF: 3.661 2020), https://doi.org/10.1016/j.apergo.2016.12.016"
+- id: J20
+  type: journal
+  title: "Quality Modeling of Printed Electronics in Aerosol Jet Printing based on Microscopic Images,"
+  year: "2020"
+  doi: "10.1115/1"
+  citation: "Sun, H., Wang, K., Li, Y., Zhang, C. and Jin, R.**, “Quality Modeling of Printed Electronics in Aerosol Jet Printing based on Microscopic Images,” ASME Transactions, Journal of Manufacturing Sciences and Engineering, 139(7): 071012, On-Line: April 10, 2017, (IF: 3.033 2020), https://doi.org/10.1115/1.4035586"
+- id: J21
+  type: journal
+  title: "Ensemble Engineering and Statistical Modeling for Parameter Calibration towards Optimal Design of Microbial Fuel Cells,"
+  year: "2017"
+  doi: "10.1016/j"
+  citation: "Sun, H., Luo, S., Jin, R.**, and He, Z.**, “Ensemble Engineering and Statistical Modeling for Parameter Calibration towards Optimal Design of Microbial Fuel Cells,” Journal of Power Sources, 356: 288-298, On-Line: February 24, 2017, (IF: 8.247 2019), https://doi.org/10.1016/j.jpowsour.2017.02.051"
+- id: J22
+  type: journal
+  title: "Functional Graphical Models for Manufacturing Process Modeling,"
+  year: "2017"
+  doi: "10.1109/TASE"
+  citation: "Sun, H.**, Huang, S. and Jin, R., “Functional Graphical Models for Manufacturing Process Modeling,” IEEE Transactions on Automation Science and Engineering, Vol. 14(4): 1612-1621, On-Line: May 02, 2017, (IF: 4.938 2020), https://doi.org/10.1109/TASE.2017.2693398"
+- id: J23
+  type: journal
+  title: "Ensemble Modelling of in situ Feature Variables for Printed Electronics Manufacturing with in situ Process Control Potential,"
+  year: "2017"
+  doi: "10.1109/LRA"
+  citation: "Li, Y.**, Mohan, K., Sun, H., and Jin, R., “Ensemble Modelling of in situ Feature Variables for Printed Electronics Manufacturing with in situ Process Control Potential,” IEEE Robotics and Automation Letters, 2(4): 1864–1870, On-Line: June 07, 2017, (IF: 3.741 2021), https://doi.org/10.1109/LRA.2017.2713242"
+- id: J24
+  type: journal
+  title: "Functional Quantitative and Qualitative Models for Quality Modeling in a Fused Deposition Modeling Process,"
+  year: "2017"
+  doi: "10.1109/TASE"
+  citation: "Sun, H., Rao, P., Kong, Z., Deng, X., and Jin, R.**, “Functional Quantitative and Qualitative Models for Quality Modeling in a Fused Deposition Modeling Process,” IEEE Transactions on Automation Science and Engineering, Vol 15(1): 393-403, On-Line: November 10, 2017, (IF: 4.938 2020), https://doi.org/10.1109/TASE.2017.2763609"
+- id: J25
+  type: journal
+  title: "Integration of Physically-based and Data-driven Approaches for Thermal Field Prediction in Additive Manufacturing,"
+  year: "2017"
+  doi: "10.1016/j"
+  citation: "Li, J., Jin, R., and Yu, H.**, “Integration of Physically-based and Data-driven Approaches for Thermal Field Prediction in Additive Manufacturing,” Materials and Design, Vol. 139:473-485, 2018, (IF: 7.991 2020), https://doi.org/10.1016/j.matdes.2017.11.028"
+- id: J26
+  type: journal
+  title: "Wafer Quality Monitoring using Spatial Dirichlet Process based Mixed-Effect Profile Modeling Scheme,"
+  year: "2018"
+  doi: "10.1016/j"
+  citation: "Liu, J., Jin, R., and Kong, Z.**, “Wafer Quality Monitoring using Spatial Dirichlet Process based Mixed-Effect Profile Modeling Scheme,” Journal of Manufacturing Systems, Vol.48 A: 21-32, On-Line: June 14, 2018, (IF: 8.633 2021), https://doi.org/10.1016/j.jmsy.2018.05.012"
+- id: J27
+  type: journal
+  title: "Non-invasive Assessment of Liver Quality in Transplantation based on Thermal Imaging Analysis,"
+  year: "2018"
+  doi: "10.1016/j"
+  citation: "Lan, Q., Sun, H., Robertson, J., Deng, X., and Jin, R. **, “Non-invasive Assessment of Liver Quality in Transplantation based on Thermal Imaging Analysis,” Computer Methods and Programs in Biomedicine, Vol. 164: 31-47, On-Line: June 30, 2018, (IF: 5.428 2021), https://doi.org/10.1016/j.cmpb.2018.06.003"
+- id: J28
+  type: journal
+  title: "A Bayesian Hierarchical Model for Quantitative and Qualitative Responses,"
+  year: "2018"
+  doi: "10.1080/00224065"
+  citation: "Kang L., Kang X., Deng X., and Jin, R.**, “A Bayesian Hierarchical Model for Quantitative and Qualitative Responses,” Journal of Quality Technology, Vol. 50 (3): 290-308, On-Line: September 18, 2018, (IF: 3.946 2020), https://doi.org/10.1080/00224065.2018.1489042"
+- id: J29
+  type: journal
+  title: "Dynamic Quality-Process Model in Consideration of Equipment Degradation,"
+  year: "2018"
+  doi: "10.1080/00224065"
+  citation: "Jin, R.**, Deng, X., Chen., X., Zhu, L., and Zhang, J., “Dynamic Quality-Process Model in Consideration of Equipment Degradation,” Journal of Quality Technology, Vol. 51(3): 217-229, On-Line: January 15, 2019, (IF: 3.946 2020), https://doi.org/10.1080/00224065.2018.1541379"
+- id: J30
+  type: journal
+  title: "Classifying Relations in Clinical Narratives using Segment Graph Convolutional and Recurrent Neural Networks (Seg-GCRNs),"
+  year: "2019"
+  doi: "10.1093/jamia/ocy157"
+  citation: "Li, Y., Jin, R., and Luo, Y.**, “Classifying Relations in Clinical Narratives using Segment Graph Convolutional and Recurrent Neural Networks (Seg-GCRNs),” Journal of the American Medical Informatics Association, Vol. 26 (3): 262-268, On-Line: December 27, 2018, (IF: 4.112 2019), https://doi.org/10.1093/jamia/ocy157"
+- id: J31
+  type: journal
+  title: "Super-SANMF: Supervised Subgraph Augmented Non-Negative Matrix Factorization for Manufacturing Time Series Data Analytics,"
+  year: "2019"
+  doi: "10.1080/24725854"
+  citation: "Sun, H.**, Jin, R., and Luo, Y., “Super-SANMF: Supervised Subgraph Augmented Non-Negative Matrix Factorization for Manufacturing Time Series Data Analytics,” IISE Transactions, Vol. 52 (1): 120-131, On-Line: May 6, 2019, (IF: 2.90 2020), https://doi.org/10.1080/24725854.2019.1581389"
+- id: J32
+  type: journal
+  title: "Manufacturing Quality Prediction Using Smooth Spatial Variable Selection Estimator with Applications in Aerosol Jet® Printed Electronics Manufacturing,"
+  year: "2020"
+  doi: "10.1080/24725854"
+  citation: "Li, Y., Sun, H., Deng, X., Zhang, C., Wang, B. and Jin, R.**, “Manufacturing Quality Prediction Using Smooth Spatial Variable Selection Estimator with Applications in Aerosol Jet® Printed Electronics Manufacturing,” IISE Transactions, Vol. 52(3): 321-333, On-Line: June 5, 2019, (IF: 2.90 2020), https://doi.org/10.1080/24725854.2019.1593556 (IISE Transactions Focus Issue on Quality and Reliability Engineering, Honorable Mention for the Best Application Paper, 2020)"
+- id: J33
+  type: journal
+  title: "Surface Temperature Monitoring in Liver Procurement via Functional Variance Change Point Analysis,"
+  year: "2020"
+  doi: "10.1214/19-AOAS1297"
+  citation: "Gao, Z., Du, P.**, Jin, R., Robertson, J.L., “Surface Temperature Monitoring in Liver Procurement via Functional Variance Change Point Analysis,” Annals of Applied Statistics, Vol. 14 (1): 143-159, 2020, (IF: 2.083 2020), https://doi.org/10.1214/19-AOAS1297"
+- id: J34
+  type: journal
+  title: "Detecting Cognitive Hacking in Visual Inspection with Physiological Measurements"
+  year: "2019"
+  doi: "10.1016/j"
+  citation: "Huang, W., Chen, X., Jin, R., and Lau, N.**, “Detecting Cognitive Hacking in Visual Inspection with Physiological Measurements”, Applied Ergonomics, Vol. 84: 103022, On-Line: January 10, 2020, (IF: 3.661 2020), https://doi.org/10.1016/j.apergo.2019.103022."
+- id: J35
+  type: journal
+  title: "Meta-modeling of High-fidelity FEA Simulation for Efficient Product and Process Design in Additive Manufacturing,"
+  year: "2020"
+  doi: "10.1016/j.addma.2020.101211"
+  citation: "Wang, L., Chen, X., Kang, S., Deng, X., and Jin, R.**, “Meta-modeling of High-fidelity FEA Simulation for Efficient Product and Process Design in Additive Manufacturing,” Additive Manufacturing, Vol. 35: 101211, On-Line: May 26, 2020, (IF: 10.998 2021), 10.1016/j.addma.2020.101211"
+- id: J36
+  type: journal
+  title: "Multivariate Regression of Mixed Responses for Evaluation of Visualization Designs,"
+  year: "2020"
+  doi: "10.1080/24725854"
+  citation: "Kang, X., Chen, X., Jin, R., Wu, H., and Deng, X.**, “Multivariate Regression of Mixed Responses for Evaluation of Visualization Designs,” IISE Transactions, Vol. 53(3): 313-325, On-Line: May 26, 2020, (IF: 2.90 2020), https://doi.org/10.1080/24725854.2020.1755068"
+- id: J37
+  type: journal
+  title: "PRIME: A Personalized Recommender System for Information Visualization Methods via Extended Matrix Completion,"
+  year: "2020"
+  doi: "10.1145/3366484"
+  citation: "Chen, X.**, Nathan, L., and Jin. R., “PRIME: A Personalized Recommender System for Information Visualization Methods via Extended Matrix Completion,” ACM Transactions on Interactive Intelligent Systems, 11, Article 7, 30 pages, April 2021, (IF: 3.37 2020), https://doi.org/10.1145/3366484"
+- id: J38
+  type: journal
+  title: "AdaPipe: A Recommender System for Adaptive Computation Pipelines in Cyber-Manufacturing Computation Services,"
+  year: "2020"
+  doi: "10.1109/TII"
+  citation: "Chen, X. and Jin. R. **, “AdaPipe: A Recommender System for Adaptive Computation Pipelines in Cyber-Manufacturing Computation Services,” IEEE Transactions on Industrial Informatics, SS on Industrial Cyber-Physical Systems New Trends in Computing and Communications, 17(9), 6221-6229, Sept. 2021, (IF: 10.215 2020), https://doi.org/10.1109/TII.2020.3035524"
+- id: J39
+  type: journal
+  title: "Family Learning: A Process Modeling Method for Cyber-Additive Manufacturing Network,"
+  year: "2020"
+  doi: "10.1080/24725854"
+  citation: "Wang, L., Chen, X., Henkel, D., and Jin, R.**, “Family Learning: A Process Modeling Method for Cyber-Additive Manufacturing Network,” IISE Transactions, 54(1), 1-16, Online: February 9, 2021, (IF: 2.90 2020), https://doi.org/10.1080/24725854.2020.1851824"
+- id: J40
+  type: journal
+  title: "Multi-modal Best Subset Modeling in Smart Manufacturing,"
+  year: "2020"
+  doi: "10.3390/s21010243"
+  citation: "Wang, L., Du, P., and Jin, R.**, “Multi-modal Best Subset Modeling in Smart Manufacturing,” Sensors, 21(1): 243, On-Line: January 1, 2021, (IF: 3.576 2020), https://doi.org/10.3390/s21010243."
+- id: J41
+  type: journal
+  title: "Cluster-based Data Filtering for Manufacturing Big Data Systems,"
+  year: "2021"
+  doi: "10.1080/00224065"
+  citation: "Li, Y.**, Deng, X., Ba, S., Myers, W., Brenneman, W., Lange, S., Zink, R., and Jin, R., “Cluster-based Data Filtering for Manufacturing Big Data Systems,” Journal of Quality Technology, Online: March 5, 2021, (IF: 3.946 2020), https://doi.org/10.1080/00224065.2021.1889420"
+- id: J42
+  type: journal
+  title: "A Prediction-Oriented Optimal Design for Visualization Recommender Systems,"
+  year: "2021"
+  doi: "10.1080/24754269"
+  citation: "Zeng, Y., Chen, X., Deng, X., and Jin, R.**, “A Prediction-Oriented Optimal Design for Visualization Recommender Systems,” Statistical Theory and Related Fields, 5(2), 134-148, Online: March 30, 2021, https://doi.org/10.1080/24754269.2021.1905376"
+- id: J43
+  type: journal
+  title: "Pyramid Ensemble Convolutional Neural Network for Virtual Computed Tomography Image Prediction in a Selective Laser Melting Process,"
+  year: "2020"
+  doi: "10.1115/1"
+  citation: "Wang, L., Chen, X., Daniel, H., and Jin, R.**, “Pyramid Ensemble Convolutional Neural Network for Virtual Computed Tomography Image Prediction in a Selective Laser Melting Process,” ASME Journal of Manufacturing Science and Engineering, 143(12): 121003, Dec 2021, (IF: 3.033 2020), https://doi.org/10.1115/1.4051077"
+- id: J44
+  type: journal
+  title: "Cost-Efficient Data-Driven Approach to Design Space Exploration for Personalized Geometric Design in Additive Manufacturing,"
+  year: "2020"
+  doi: "10.1115/1"
+  citation: "Kang, S., Deng, X., and Jin, R.**, “Cost-Efficient Data-Driven Approach to Design Space Exploration for Personalized Geometric Design in Additive Manufacturing,” Journal of Computing and Information Science in Engineering, 21(6): 061008, Dec 2021, (IF: 1.855 2020), https://doi.org/10.1115/1.4050984"
+- id: J45
+  type: journal
+  title: "Adaptively Weighted Top-N Recommendation for Organ Matching,"
+  year: "2021"
+  doi: "10.1145/3469657"
+  citation: "Shojaee, P., Chen, X., and Jin, R.**, “Adaptively Weighted Top-N Recommendation for Organ Matching,” ACM Transactions on Computing for Healthcare, 3(1), 1–29, Oct. 15, 2021, https://doi.org/10.1145/3469657"
+- id: J46
+  type: journal
+  title: "Modeling of Pre-transplantation Liver Viability with Spatial-temporal Smooth Variable Selection,"
+  year: "2021"
+  doi: "10.1016/j"
+  citation: "Lan, Q., Li, Y., Robertson, J., and Jin, R.**, “Modeling of Pre-transplantation Liver Viability with Spatial-temporal Smooth Variable Selection,” Computer Methods and Programs in Biomedicine, 208, 106264, 0169-2607, Sep 2021, (IF: 5.428 2021), https://doi.org/10.1016/j.cmpb.2021.106264"
+- id: J47
+  type: journal
+  title: "Challenges of Modeling and Analysis in Cybermanufacturing: A Review from a Machine Learning and Computation Perspective,"
+  year: "2021"
+  doi: "10.1007/s10845-021-01817-9"
+  citation: "Kang, S., Jin, R., Deng, X., and Kenett, Ron S.**, “Challenges of Modeling and Analysis in Cybermanufacturing: A Review from a Machine Learning and Computation Perspective,” Journal of Intelligent Manufacturing, Aug 2021, (IF: 6.485 2021), https://doi.org/10.1007/s10845-021-01817-9"
+- id: J48
+  type: journal
+  title: "Monitoring Runtime Metrics of Fog Manufacturing via a Qualitative and Quantitative (QQ) Control Chart,"
+  year: "2021"
+  doi: "10.1145/3501262"
+  citation: "Li, Y., Wang, L., Lee, D., and Jin, R.**, “Monitoring Runtime Metrics of Fog Manufacturing via a Qualitative and Quantitative (QQ) Control Chart,” ACM Transactions on Internet of Things, (IF: 3.135 2021), 1-19, Nov. 15, 2021, https://doi.org/10.1145/3501262."
+- id: J49
+  type: journal
+  title: "Commentary on ‘Visualization in Operations Management Research’ (3 pages),"
+  year: "2021"
+  doi: ""
+  citation: "Jin, R., “Commentary on ‘Visualization in Operations Management Research’ (3 pages),” INFORMS Journal on Data Science, Published Online: Dec. 28, 2021."
+- id: J50
+  type: journal
+  title: "INN: An Interpretable Neural Network for AI Incubation in Manufacturing,"
+  year: "2022"
+  doi: "10.1109/TASE.2022.3148977"
+  citation: "Chen, X.**, Zeng, Y., Kang, S., and Jin, R., “INN: An Interpretable Neural Network for AI Incubation in Manufacturing,” ACM Transactions on Intelligent Systems and Technology, (IF: 4.654 2020), 20(1), 285-295, Feb. 14, 2022, 10.1109/TASE.2022.3148977"
+- id: J51
+  type: journal
+  title: "Multi-task Learning with Latent Variation Decomposition for Multivariate Responses in a Manufacturing Network,"
+  year: "2022"
+  doi: "10.1109/TASE"
+  citation: "Li, Y., Yan, H., and Jin, R.**, “Multi-task Learning with Latent Variation Decomposition for Multivariate Responses in a Manufacturing Network,” IEEE Transactions on Automation Science and Engineering, (IF: 4.938 2020), 20 (1), February 14, 2022. DOI: 10.1109/TASE.2022.3148977"
+- id: J52
+  type: journal
+  title: "Investigating Dielectric Spectroscopy and Soft Sensing for Nondestructive Quality Assessment of Engineered Tissues,"
+  year: "2022"
+  doi: ""
+  citation: "Zeng, Y. +, Shohan, S. +, Chen, X., Jin, R.**, and Shirwaiker R.A.**, “Investigating Dielectric Spectroscopy and Soft Sensing for Nondestructive Quality Assessment of Engineered Tissues,” Biosensors and Bioelectronics, (IF: 10.618 2021), 215, Nov. 15, 2022."
+- id: J53
+  type: journal
+  title: "Bayesian Sparse Regression for Mixed Multi-Responses with Application to Runtime Metrics Prediction in Fog Manufacturing,"
+  year: "2022"
+  doi: "10.1080/00401706"
+  citation: "Chen, X., Kang, X., Jin, R., and Deng, X.**, “Bayesian Sparse Regression for Mixed Multi-Responses with Application to Runtime Metrics Prediction in Fog Manufacturing,” Technometrics, (IF: 2.988 2020), 65, 206-219, Oct 31, 2022, https://doi.org/10.1080/00401706.2022.2134928"
+- id: J54
+  type: journal
+  title: "Bayesian D-Optimal Design of Experiments with Quantitative and Qualitative Responses,"
+  year: "2023"
+  doi: "10.51387/23-NEJSDS30"
+  citation: "Kang, L., Deng, X., and Jin, R., “Bayesian D-Optimal Design of Experiments with Quantitative and Qualitative Responses,” the New England Journal of Statistics in Data Science, 1, 3, 1-15, April 21, 2023, https://doi.org/10.51387/23-NEJSDS30."
+- id: J55
+  type: journal
+  title: "Distributed Data Filtering and Modeling for Fog and Networked Manufacturing,"
+  year: "2023"
+  doi: ""
+  citation: "Li, Y.**, Wang, L., Chen, X., and Jin, R., “Distributed Data Filtering and Modeling for Fog and Networked Manufacturing,” IISE Transactions, (IF: 2.90 2020), published online: April 5, 2023."
+- id: J56
+  type: journal
+  title: "Ensemble Active Learning by Contextual Bandits for Artificial Intelligence Incubation in Manufacturing,"
+  year: "2024"
+  doi: "10.1145/3627821"
+  citation: "Zeng, Y., Chen, X., and Jin, R.**, “Ensemble Active Learning by Contextual Bandits for Artificial Intelligence Incubation in Manufacturing,” ACM Transactions on Intelligent Systems and Technology, (IF: 4.654 2020), 15, 1, 1-26, February 29, 2024. https://doi.org/10.1145/3627821"
+- id: J57
+  type: journal
+  title: "Improving Assessment in Kidney Transplantation by Multitask General Path Model,"
+  year: "2023"
+  doi: "10.1016/j"
+  citation: "Lan, Q., Chen, X., Li, M., Robertson, J., Lei, Y., and Jin, R. **, 2023, “Improving Assessment in Kidney Transplantation by Multitask General Path Model,” Computer Methods and Programs in Biomedicine Update, 4, 100127. https://doi.org/10.1016/j.cmpbup.2023.100127"
+- id: J58
+  type: journal
+  title: "Mutual Active Learning for Engineering Regulated Statistical Digital Twin Models,"
+  year: "2023"
+  doi: "10.1109/TII"
+  citation: "Wang, L., Wang, X., Ji, Q., Wang, L., and Jin, R.**, “Mutual Active Learning for Engineering Regulated Statistical Digital Twin Models,” IEEE Transactions on Industrial Informatics, (IF: 10.215 2020), 20, 4, 6167-6176, April 2024. DOI: 10.1109/TII.2023.3344134"
+- id: J59
+  type: journal
+  title: "Efficient Estimation and Selection for Regularized Dynamic Logistic Regression,"
+  year: "2024"
+  doi: "10.1080/24725854"
+  citation: "Shen, S., Jin, R., and Deng, X.**, 2025, “Efficient Estimation and Selection for Regularized Dynamic Logistic Regression,” IISE Transactions, 57(6), pp. 639-654. https://doi.org/10.1080/24725854.2024.2359991"
+- id: J60
+  type: journal
+  title: "Lori: Local Low-rank Response Imputation for Automatic Configuration of Contextualized Artificial Intelligence,"
+  year: "2024"
+  doi: "10.1109/TII"
+  citation: "Chen, X., and Jin, R.**, “Lori: Local Low-rank Response Imputation for Automatic Configuration of Contextualized Artificial Intelligence,” IEEE Transactions on Industrial Informatics, 20, 12, 13707-13718, 2024, (IF: 10.215 2020), DOI: 10.1109/TII.2024.3431079."
+- id: J61
+  type: journal
+  title: "High-Quality Dataset-Sharing and Trade Based on A Performance-Oriented Directed Graph Neural Network,"
+  year: "2025"
+  doi: "10.1109/TASE"
+  citation: "Zeng, Y., Zhou, X., Chilukuri, P. K., Lourentzou, I., and Jin, R.**, “High-Quality Dataset-Sharing and Trade Based on A Performance-Oriented Directed Graph Neural Network,” IEEE Transactions on Automation Science and Engineering, 22, 15576-15587, April, 30, 2025, DOI: 10.1109/TASE.2025.3561081"
+- id: J62
+  type: journal
+  title: "Machine Learning Control Charts for Monitoring Spatio-Temporal Data Streams,"
+  year: "2025"
+  doi: ""
+  citation: "Zhou, Y., Jin, R., and Qiu, P., “Machine Learning Control Charts for Monitoring Spatio-Temporal Data Streams,” Quality and Reliability Engineering International, Accepted on 5/9/2025."
+- id: J63
+  type: journal
+  title: "Ensemble Computational Pipelines for Robust Modeling and Prediction in Manufacturing,"
+  year: "2025"
+  doi: ""
+  citation: "Chen, Y., Chen, X., Jin, R., and Liu, M.**, “Ensemble Computational Pipelines for Robust Modeling and Prediction in Manufacturing,” INFORMS Journal on Data Science, (IF: N/A), Accepted on 11/15/2025."
+- id: J64
+  type: journal
+  title: "Encrypted Fringe Projection Profilometry,"
+  year: "2026"
+  doi: ""
+  citation: "Cheng, Y., Gui, Z., Guan, L., Jin, R., and Li, B.**, “Encrypted Fringe Projection Profilometry,” Optics Letters, Accepted on 1/20/2026."
+- id: J65
+  type: submitted
+  title: "VLP: A Visual Language Processing Modeling Framework via an Attention-on-Attention Mechanism for Human-Guided Artificial Intelligence Incubation,"
+  year: "2021"
+  doi: ""
+  citation: "Chen, X. and Jin, R.**, “VLP: A Visual Language Processing Modeling Framework via an Attention-on-Attention Mechanism for Human-Guided Artificial Intelligence Incubation,” ACM Transactions on Interactive Intelligent Systems, (IF: 3.147 2020), Submitted on 11/27/2021."
+- id: J66
+  type: submitted
+  title: "World Map of AI: A Visualization of Datasets and AI Methods based on A Latent Neural Recommender System,"
+  year: "2022"
+  doi: ""
+  citation: "Chen, X., Shojaee, P., and Jin, R.**, “World Map of AI: A Visualization of Datasets and AI Methods based on A Latent Neural Recommender System,” INFORMS Journal on Data Science, (IF: N/A), Submitted on 10/17/2022."
+- id: J67
+  type: submitted
+  title: "Robust Joint Modeling for Data with Continuous and Binary Responses,"
+  year: "2026"
+  doi: ""
+  citation: "Wang, Y., Jin, R., and Kang, L., “Robust Joint Modeling for Data with Continuous and Binary Responses,” Technometrics, Submitted on 3/13/2026."
+- id: C1
+  type: conference
+  title: "Robust Fixture Layout Design for a Product Family Assembled in a Multistage Reconfigurable Line,"
+  year: "2006"
+  doi: "10.1115/1.3123320"
+  citation: "Izquierdo, L.**, Du, H., Hu, J., Jin, R., Shi, J. and Jee, H., “Robust Fixture Layout Design for a Product Family Assembled in a Multistage Reconfigurable Line,” ASME International Conference on Manufacturing Sciences and Engineering, October 8-11, 2006, Ypsilanti, Michigan, MSEC2006-21082, pp. 693-702, https://doi.org/ 10.1115/1.3123320"
+- id: C2
+  type: conference
+  title: "Curve Monitoring for a Single-Crystal Ingot Growth Process,"
+  year: ""
+  doi: "10.2991/978-94-6239-100-0_43"
+  citation: "Zhu, L., Dai, C., Sun, H., Li, W., Jin, R., and Wang, K.**, “Curve Monitoring for a Single-Crystal Ingot Growth Process,” in Proceedings of the 5th International Asia Conference on Industrial Engineering and Management Innovation (IEMI2014), pp. 227-232. Atlantis Press, https://doi-org/10.2991/978-94-6239-100-0_43"
+- id: C3
+  type: conference
+  title: "Quantitative and Qualitative Evaluation for Organ Preservation in Transplant,"
+  year: "2015"
+  doi: ""
+  citation: "Lan, Q., Jin, R.** and Robertson, J., “Quantitative and Qualitative Evaluation for Organ Preservation in Transplant,” in Proceedings of Industrial and Systems Engineering Research Conference 2015"
+- id: C4
+  type: conference
+  title: "Process Modeling and Mapping for a Plasma Spray Coating Process,"
+  year: "2015"
+  doi: ""
+  citation: "Sun, H.**, Jin, R. and Zimmerman, B., “Process Modeling and Mapping for a Plasma Spray Coating Process,” in Proceedings of Industrial and Systems Engineering Research Conference 2015. (Best Student Paper Award Finalist, Process Industries Track, Industrial and Systems Engineering Research Conference 2015)"
+- id: C5
+  type: conference
+  title: "Variation Analysis and Visualization of Manufacturing Processes via Augmented Reality,"
+  year: "2016"
+  doi: ""
+  citation: "Chen, X., Sun, H. and Jin, R.**, “Variation Analysis and Visualization of Manufacturing Processes via Augmented Reality,” in Proceedings of Industrial and Systems Engineering Research Conference 2016."
+- id: C6
+  type: conference
+  title: "Ensemble Modelling of in situ Feature Variables for Printed Electronics Manufacturing with in situ Process Control Potential,"
+  year: "2017"
+  doi: ""
+  citation: "Li, Y., Mohan, K., Sun, H., and Jin, R.**, “Ensemble Modelling of in situ Feature Variables for Printed Electronics Manufacturing with in situ Process Control Potential,” IEEE CASE 2017,"
+- id: C7
+  type: conference
+  title: "Predictive Offloading in Mobile-Fog-Cloud enabled Cyber-Manufacturing Systems,"
+  year: "2018"
+  doi: "10.1109/ICPHYS.2018.8387654"
+  citation: "Chen, X., Wang, L., Wang, C., and Jin, R.**, “Predictive Offloading in Mobile-Fog-Cloud enabled Cyber-Manufacturing Systems,” in Proceedings of IEEE International Conference on Industrial Cyber-Physical Systems (ICPS) 2018, https://doi-org/10.1109/ICPHYS.2018.8387654"
+- id: C8
+  type: conference
+  title: "Data Fusion for in situ Layer-wise Modeling and Feedforward Control of Selective Laser Melting Processes,"
+  year: "2018"
+  doi: ""
+  citation: "Wang, L.**, Jin, R., and Henkel, D., “Data Fusion for in situ Layer-wise Modeling and Feedforward Control of Selective Laser Melting Processes,” in Proceedings of IISE Annual Conference 2018."
+- id: C9
+  type: conference
+  title: "Data Fusion Pipelines for Autonomous Smart Manufacturing,"
+  year: "2018"
+  doi: "10.1109/COASE.2018.8560567"
+  citation: "Chen, X. and Jin, R. **, “Data Fusion Pipelines for Autonomous Smart Manufacturing,” in Proceedings of IEEE CASE 2018. https://doi-org/10.1109/COASE.2018.8560567"
+- id: C10
+  type: conference
+  title: "Fog Computing for Distributed Family Learning in Cyber-Manufacturing Modeling,"
+  year: "2019"
+  doi: "10.1109/ICPHYS.2019.8780264"
+  citation: "Zhang, Y., Wang, L., Chen, X., and Jin, R.**, “Fog Computing for Distributed Family Learning in Cyber-Manufacturing Modeling,” in Proceedings of IEEE Industrial Cyber Physical Systems (ICPS) 2019. https://doi-org/10.1109/ICPHYS.2019.8780264"
+- id: C11
+  type: conference
+  title: "Data based modeling of aero engine vibration responses,"
+  year: "2019"
+  doi: ""
+  citation: "Krishnan, M., Jin, R., Sever, I. A., and Tarazaga, P. A. (2020), “Data based modeling of aero engine vibration responses,” In Sensors and Instrumentation, Aircraft/Aerospace, Energy Harvesting & Dynamic Environments Testing, Volume 7: Proceedings of the 37th IMAC, A Conference and Exposition on Structural Dynamics 2019 (pp. 365-368)"
+- id: C12
+  type: conference
+  title: "Rule Extraction to Identify Export Regulation Compliance of AM Parts,"
+  year: "2020"
+  doi: ""
+  citation: "Kang, S.**, Taylor, V., Okwei, M., Schultz, B., and Jin, R., “Rule Extraction to Identify Export Regulation Compliance of AM Parts,” in Proceedings of IISE Annual Conference 2020."
+- id: C13
+  type: conference
+  title: "System Informatics and Hypothesis Tests of Significant Factors to Performance in a Fog Manufacturing System,"
+  year: "2020"
+  doi: ""
+  citation: "Zhang, Y., Wang, L., Chen, C., Lee, D., and Jin, R.**, “System Informatics and Hypothesis Tests of Significant Factors to Performance in a Fog Manufacturing System,” in Proceedings of IISE Annual Conference 2020."
+- id: C14
+  type: conference
+  title: "Monitoring System for Anomaly Detection in Fog Manufacturing,"
+  year: "2020"
+  doi: "10.1109/ICPS48405.2020.9274741"
+  citation: "Wang, L., Zhang, Y., Chen, C., and Jin, R.**, “Monitoring System for Anomaly Detection in Fog Manufacturing,” in Proceedings of IEEE Industrial Cyber Physical Systems (ICPS) 2020, https://doi-org/10.1109/ICPS48405.2020.9274741"
+- id: C15
+  type: conference
+  title: "Online Computation Performance Analysis for Distributed Machine Learning Pipelines in Fog Manufacturing,"
+  year: "2020"
+  doi: "10.1109/CASE48305.2020.9216979"
+  citation: "Wang, L., Zhang, Y., Chen, C., and Jin, R.**, “Online Computation Performance Analysis for Distributed Machine Learning Pipelines in Fog Manufacturing,” in Proceedings of IEEE CASE 2020, https://doi-org/10.1109/CASE48305.2020.9216979"
+- id: C16
+  type: conference
+  title: "Deep Neural Network Pipelines for Multivariate Time Series Classification in Smart Manufacturing,"
+  year: "2021"
+  doi: "10.1109/ICPS49255.2021.9468245"
+  citation: "Shojaee, P., Zeng, Y., Chen, X., Jin, R.**, Deng, X., Zhang, C., 2021, “Deep Neural Network Pipelines for Multivariate Time Series Classification in Smart Manufacturing,” IEEE 4th International Conference on Industrial Cyberphysical Systems (ICPS) 2021, https://doi-org/10.1109/ICPS49255.2021.9468245"
+- id: C17
+  type: conference
+  title: "Predictive Offloading in Fog Manufacturing for Computational Pipelines using Multi-task Learning,"
+  year: "2021"
+  doi: "10.1109/CASE49439.2021.9551674"
+  citation: "Nallendran, R.V., Wang, L., and Jin, R.**, 2021, “Predictive Offloading in Fog Manufacturing for Computational Pipelines using Multi-task Learning,” in Proceedings of IEEE CASE 2021, https://doi-org/10.1109/CASE49439.2021.9551674"
+- id: C18
+  type: conference
+  title: "Contextual Bandit Guided Data Farming for Deep Neural Networks in Manufacturing Industrial Internet,"
+  year: "2022"
+  doi: ""
+  citation: "Zeng, Y., Shojaee, P., Faruqui, S., Alaeddini, A., and Jin, R.**, 2022, “Contextual Bandit Guided Data Farming for Deep Neural Networks in Manufacturing Industrial Internet,” in Proceedings of IEEE 5th International Conference on Industrial Cyberphysical Systems (ICPS) 2022."
+- id: C19
+  type: conference
+  title: "A Task-Driven Privacy-Preserving Data-Sharing Framework For Industrial Internet,"
+  year: "2022"
+  doi: ""
+  citation: "Shojaee, P., Zeng, Y., Wahed, M., Seth A., Jin, R., Lourentzou, I., 2022, “A Task-Driven Privacy-Preserving Data-Sharing Framework For Industrial Internet,” 2022 IEEE International Conference on Big Data, Dec. 17, 2022"
+- id: C20
+  type: conference
+  title: "ModelPred: A Framework for Predicting Trained Model from Training Data,"
+  year: "2023"
+  doi: "10.1109/SaTML54575"
+  citation: "Zeng, Y., Wang, T.J., Chen, S., Just, H.A., Jin, R., and Jia, R.**, 2023, “ModelPred: A Framework for Predicting Trained Model from Training Data,” 2023 IEEE 1st Conference on Secure and Trustworthy Machine Learning (SaTML), 2023, Doi: 10.1109/SaTML54575.2023.00037."
+- id: C21
+  type: conference
+  title: "Synthetic Data Generation and Sampling for Online Training of DNNs in Manufacturing Supervised Learning Problems,"
+  year: "2023"
+  doi: ""
+  citation: "Zeng, Y., Thiyagarajan, P., Chan, B., and Jin, R.**, 2023, “Synthetic Data Generation and Sampling for Online Training of DNNs in Manufacturing Supervised Learning Problems,” 2023 IEEE International Conference on Automation Science and Engineering."
+- id: C22
+  type: conference
+  title: "Generating Optimized 3D Designs for Manufacturing Using a Guided Voxel Diffusion Model,"
+  year: "2024"
+  doi: ""
+  citation: "Chilukuri, P. K., Song, B., Kang, S., and Jin, R.**, 2024, “Generating Optimized 3D Designs for Manufacturing Using a Guided Voxel Diffusion Model,” in Proc. ASME 2024 Int. Manuf. Sci. Eng. Conf., MSEC 2024, Knoxville, TN, USA."
+- id: C23
+  type: conference
+  title: "High-Quality Privacy Preserving Text Data Sharing for Manufacturing Machine Learning Data Market,"
+  year: "2025"
+  doi: ""
+  citation: "Liu, H., Zeng, Y., Chilukuri, P.K., Jin, R.**, 2025, “High-Quality Privacy Preserving Text Data Sharing for Manufacturing Machine Learning Data Market,” IISE Annual Conference and Expo 2025, Atlanta, GA."
+- id: C24
+  type: conference
+  title: "Production Optimization considering Processing Time Uncertainty and Cell Viability in Tissue Engineered Medical Products Manufacturing"
+  year: "2025"
+  doi: ""
+  citation: "Kothyari, A., Ahmed, N., Jin, R., Shirwaiker, R., and Sarin, S., 2025, “Production Optimization considering Processing Time Uncertainty and Cell Viability in Tissue Engineered Medical Products Manufacturing”, IISE Annual Conference and Expo 2025, Atlanta, GA."
+- id: C25
+  type: conference
+  title: "FAIR: Facilitating Artificial Intelligence Resilience in Manufacturing Industrial Internet,"
+  year: "2025"
+  doi: ""
+  citation: "Zeng, Y., Lourentzou, I., Deng, X., and Jin, R.**, 2025, “FAIR: Facilitating Artificial Intelligence Resilience in Manufacturing Industrial Internet,” IEEE Cyber Security and Resilience Conference, Chania, Crete, Greece."
+- id: C26
+  type: conference
+  title: "DCAF: Dynamic Cross-Attention Feature Fusion from Robotic Anomaly Detection to Position Accuracy Modeling,"
+  year: "2025"
+  doi: ""
+  citation: "Liu, H., Qiao, G., Piliptchak, P., Moore, J., Sawyer, D., Zeng, Y., and Jin, R.**, 2025, “DCAF: Dynamic Cross-Attention Feature Fusion from Robotic Anomaly Detection to Position Accuracy Modeling,” IEEE CASE, Los Angeles, CA."
+- id: C27
+  type: conference
+  title: "Contrastive Ensemble Active Learning for Data Quality Improvements for Resilient Manufacturing AI Model Prediction,"
+  year: "2025"
+  doi: ""
+  citation: "Jin, X., Zeng, Y., Liu, H., and Jin, R.**, 2025, “Contrastive Ensemble Active Learning for Data Quality Improvements for Resilient Manufacturing AI Model Prediction,” the IEEE International Conference on Data Mining, the First Resilient AI for Manufacturing workshop, Washington, DC."
+- id: C28
+  type: conference
+  title: "Robust Analysis for Resilient AI System,"
+  year: "2025"
+  doi: "10.1109/ICDMW69685.2025.00196"
+  citation: "Wang, Y., Jin, R., and Kang, L., 2025, “Robust Analysis for Resilient AI System,” the IEEE International Conference on Data Mining, the First Resilient AI for Manufacturing workshop, Washington, DC, Nov. 12-15, 2025. 10.1109/ICDMW69685.2025.00196"
+- id: C29
+  type: conference
+  title: "Hierarchical Bayesian Dataset Selection for High-Quality Data Sharing,"
+  year: "2025"
+  doi: ""
+  citation: "Zhou, X., Zeng, Y., Jin, R., and Lourentzou, I., 2026, “Hierarchical Bayesian Dataset Selection for High-Quality Data Sharing,” the 40th AAAI Conference on Artificial Intelligence, AAAI 2026, Accepted on 11/7/2025 (Accepted as a Presentation Paper)."
