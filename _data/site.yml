@@ -1,0 +1,20 @@
+lab_name: Laboratory of Data Science and Visualization
+lab_name_line1: Laboratory of
+lab_name_line2: Data Science and Visualization
+short_name: LDSV
+university: Virginia Tech
+department: Grado Department of Industrial and Systems Engineering
+location: Blacksburg, VA 24061, USA
+start_year: 2011
+
+director:
+  name: Ran Jin
+  title: Professor
+  email: jran5@vt.edu
+  orcid: 0000-0003-3847-4538
+
+header_affiliation: at Virginia Tech
+
+social:
+  linkedin: ''
+  google_scholar: ''

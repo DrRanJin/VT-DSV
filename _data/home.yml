@@ -1,0 +1,48 @@
+hero:
+  title: Data-Driven Intelligence for Advanced Manufacturing
+  description: We develop data analytics, modeling, visualization, and intelligent systems to monitor, optimize, and control manufacturing processes and networks in the era of Industrial Internet.
+  button_label: Explore Our Research
+  button_url: /research/
+  image: /images/layout-v4/hero-smart-manufacturing.jpg
+  image_alt: Generated industrial AI and smart manufacturing visualization
+
+focus_areas:
+  - icon: "⌁"
+    title: Data Analytics
+    description: Statistical modeling, machine learning, and optimization
+  - icon: "⚙"
+    title: Smart Manufacturing
+    description: Process monitoring, quality control, and predictive maintenance
+  - icon: "✣"
+    title: Industrial Internet
+    description: Fog/edge computing and cyber-physical systems
+  - icon: "◉"
+    title: Human–Machine Collaboration
+    description: Cognitive visualization and adaptive interfaces
+  - icon: "⌬"
+    title: Additive Manufacturing Networks
+    description: Cyber-physical additive manufacturing and digital twins
+
+featured_research:
+  - title: Data Analytics in Manufacturing
+    summary: Modeling, monitoring and control across manufacturing design, processes, and networks.
+    image: /images/layout-v4/research-data-analytics.jpg
+    alt: Generated connected manufacturing analytics visualization
+    link: /research/
+  - title: Industrial Internet & Fog Computing
+    summary: Computation services, data integration, and real-time decision making at the edge.
+    image: /images/layout-v4/research-industrial-internet.jpg
+    alt: Generated Industrial Internet and fog computing visualization
+    link: /research/
+  - title: Cyber Additive Manufacturing
+    summary: Data-driven control and digital twins for additive manufacturing systems and networks.
+    image: /images/layout-v4/research-additive.jpg
+    alt: Generated cyber additive manufacturing visualization
+    link: /research/
+  - title: Cognitive Visualization
+    summary: Human-machine collaboration and adaptive visualization for complex decision support.
+    image: /images/layout-v4/research-cognitive.jpg
+    alt: Generated cognitive visualization and human-machine collaboration visualization
+    link: /research/
+
+news_limit: 3

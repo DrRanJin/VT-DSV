@@ -1,0 +1,6 @@
+To fully remove the old Virginia Tech logo/wordmark material from the public repository, delete these old items if they still exist:
+
+1. DESIGN_REFERENCE_V4.png
+2. preview/   (the entire old preview folder)
+
+The live site does not need either item. The new standalone-preview.html remains available for local review.

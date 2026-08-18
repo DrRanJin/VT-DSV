@@ -2,7 +2,7 @@
   <div class="nav-wrap container v4-nav-wrap">
     <a class="brand v4-brand" href="{{ '/' | relative_url }}">
       <span class="v4-orbit-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></span>
-      <span class="v4-brand-copy"><strong>Laboratory of<br>Data Science and Visualization</strong><small>at Virginia Tech</small></span>
+      <span class="v4-brand-copy"><strong>{{ site.data.site.lab_name_line1 }}<br>{{ site.data.site.lab_name_line2 }}</strong><small>{{ site.data.site.header_affiliation }}</small></span>
     </a>
     <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.body.classList.toggle('nav-open')">☰</button>
     <nav>{% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}<span class="v4-search" aria-hidden="true">⌕</span></nav>
