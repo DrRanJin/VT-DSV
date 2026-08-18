@@ -1,0 +1,28 @@
+title: Laboratory of Data Science and Visualization
+subtitle: Industrial AI · Smart Manufacturing · Data Analytics
+description: Laboratory of Data Science and Visualization at Virginia Tech, directed by Professor Ran Jin.
+url: ''
+baseurl: ''
+email: jran5@vt.edu
+orcid: 0000-0003-3847-4538
+markdown: kramdown
+permalink: pretty
+collections:
+  members:
+    output: true
+defaults:
+- scope:
+    path: ''
+  values:
+    layout: default
+- scope:
+    type: members
+  values:
+    layout: member
+exclude:
+- README.md
+- PRIVACY_REVIEW.md
+- SOURCE_NOTES.md
+- preview
+- scripts
+copyright: © 2026 Laboratory of Data Science and Visualization. All rights reserved.
